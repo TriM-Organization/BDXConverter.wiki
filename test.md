@@ -1,4 +1,0 @@
-# ABC
-abc
-
-test
